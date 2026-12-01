@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="RoadCast yol boyunca 13.000'den fazla noktayı sesli anlatır; Roadio ile kişisel günlük haber özetinizi dinleyin. Ekrana değil, yola odaklanın.">
+  <meta name="description" content="İstanbul, Viyana, Paris, Roma ve daha yüzlerce şehirde 13.000+ noktanın tarihini konumunuza göre sesli dinleyin; Roadio ile günlük haber özetlerini eller serbest takip edin.">
   <meta name="theme-color" content="#0B0A14">
   <meta name="apple-itunes-app" content="app-id=6793202186">
   <meta property="og:type" content="website">
@@ -11,7 +11,51 @@
   <meta property="og:description" content="Konumunuza özel sesli hikâyeler ve size özel günlük haber özetleri.">
   <meta property="og:image" content="https://theroadcast.app/logo.png">
   <title>RoadCast | Yolun Hikâyesini ve Gündemi Dinle</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "TheRoadCast",
+    "operatingSystem": "iOS",
+    "applicationCategory": "TravelApplication",
+    "url": "https://theroadcast.app/",
+    "downloadUrl": "https://apps.apple.com/us/app/theroadcast/id6793202186",
+    "areaServed": [
+      { "@type": "City", "name": "İstanbul" },
+      { "@type": "City", "name": "Viyana" },
+      { "@type": "City", "name": "Paris" },
+      { "@type": "City", "name": "Roma" },
+      { "@type": "City", "name": "Londra" },
+      { "@type": "City", "name": "Ankara" },
+      { "@type": "City", "name": "İzmir" },
+      { "@type": "City", "name": "Antalya" },
+      { "@type": "City", "name": "Adana" },
+      { "@type": "City", "name": "Barcelona" },
+      { "@type": "City", "name": "Berlin" },
+      { "@type": "City", "name": "Amsterdam" },
+      { "@type": "City", "name": "Atina" },
+      { "@type": "City", "name": "Acireale" },
+      { "@type": "City", "name": "A Coruña" },
+      { "@type": "City", "name": "Dedeağaç" },
+      { "@type": "City", "name": "Budapeşte" }
+    ],
+    "featureList": [
+      "13.000+ Konum Bazlı Sesli Tarih ve Kültür Hikâyesi",
+      "Roadio Kişiselleştirilmiş Günlük Haber Özetleri",
+      "Çevrimdışı (İnternetsiz) Şehir Paketleri",
+      "Apple CarPlay Desteği",
+      "Çok Dilli Yapay Zekâ Rehber Asistanı"
+    ]
+  }
+  </script>
   <!-- Meta Pixel template: add the Pixel ID and initialization snippet here when ready. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){window.dataLayer.push(arguments);}
+    gtag('js', new Date());
+    window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TSQKDLJW"></script>
   <style>
     :root {
       color-scheme: dark;
@@ -140,6 +184,13 @@
     .feature-icon { display: grid; place-items: center; width: 48px; height: 48px; margin-bottom: 20px; border: 1px solid rgba(138,43,226,.25); border-radius: 15px; color: var(--cyan); background: linear-gradient(145deg, rgba(138,43,226,.23), rgba(0,210,255,.08)); font-size: 1.4rem; }
     .feature-card h3 { margin: 0 0 10px; font-size: 1.05rem; line-height: 1.35; }
     .feature-card p { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.65; }
+    .features-section { padding-bottom: 30px; }
+    .city-packages { padding: 24px 0 76px; }
+    .city-packages h2 { margin: 0 0 22px; font-size: clamp(1.55rem, 3vw, 2.15rem); letter-spacing: -.04em; }
+    .city-badges { display: flex; flex-wrap: wrap; gap: 10px; }
+    .city-badge { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border: 1px solid rgba(215,207,255,.15); border-radius: 999px; color: #e8e5f4; background: linear-gradient(145deg, rgba(26,24,46,.96), rgba(21,19,38,.96)); font-size: .88rem; font-weight: 700; }
+    .city-badge span { font-size: 1rem; }
+    .city-note { margin: 19px 0 0; color: var(--muted); line-height: 1.7; }
     .carplay-section { padding-top: 40px; }
     .carplay-grid { display: grid; grid-template-columns: 1.12fr .88fr; align-items: center; gap: clamp(32px, 6vw, 78px); }
     .carplay-frame {
@@ -216,6 +267,8 @@
       .chip-bottom { left: 0; bottom: 48px; }
       .section { padding: 57px 0 68px; }
       .feature-card { min-height: 0; padding: 21px 18px; }
+      .features-section { padding-bottom: 20px; }
+      .city-packages { padding: 24px 0 54px; }
       .audio-grid { grid-template-columns: 1fr; }
       .bottom-cta { align-items: flex-start; flex-direction: column; margin: 24px 0 55px; }
       .footer-inner { align-items: flex-start; flex-direction: column; justify-content: center; padding: 22px 0; }
@@ -300,7 +353,7 @@
       </div>
     </section>
 
-    <section class="wrap section" id="features" aria-labelledby="features-title">
+    <section class="wrap section features-section" id="features" aria-labelledby="features-title">
       <div class="section-heading">
         <span class="eyebrow" data-i18n="featuresEyebrow">Yolculuğunuza eşlik eden</span>
         <h2 id="features-title" data-i18n="featuresTitle">Yolculuğunuzun her anına özel.</h2>
@@ -328,6 +381,29 @@
           <p data-i18n="feature4Desc">Dinlediğiniz yer veya rota hakkında yapay zekâ asistanına anında soru sorun.</p>
         </article>
       </div>
+    </section>
+
+    <section class="wrap section city-packages" aria-labelledby="city-packages-title">
+      <h2 id="city-packages-title" data-i18n="cityPackagesTitle">Keşfedebileceğiniz Popüler Şehir Paketleri</h2>
+      <div class="city-badges" aria-label="Popüler şehir paketleri" data-i18n-aria="cityBadgeAria">
+        <span class="city-badge"><span aria-hidden="true">🇹🇷</span>İstanbul</span>
+        <span class="city-badge"><span aria-hidden="true">🇦🇹</span>Viyana</span>
+        <span class="city-badge"><span aria-hidden="true">🇫🇷</span>Paris</span>
+        <span class="city-badge"><span aria-hidden="true">🇮🇹</span>Roma</span>
+        <span class="city-badge"><span aria-hidden="true">🇬🇧</span>Londra</span>
+        <span class="city-badge"><span aria-hidden="true">🇹🇷</span>Adana</span>
+        <span class="city-badge"><span aria-hidden="true">🇹🇷</span>Antalya</span>
+        <span class="city-badge"><span aria-hidden="true">🇹🇷</span>İzmir</span>
+        <span class="city-badge"><span aria-hidden="true">🇪🇸</span>Barcelona</span>
+        <span class="city-badge"><span aria-hidden="true">🇩🇪</span>Berlin</span>
+        <span class="city-badge"><span aria-hidden="true">🇳🇱</span>Amsterdam</span>
+        <span class="city-badge"><span aria-hidden="true">🇬🇷</span>Atina</span>
+        <span class="city-badge"><span aria-hidden="true">🇮🇹</span>Acireale</span>
+        <span class="city-badge"><span aria-hidden="true">🇪🇸</span>A Coruña</span>
+        <span class="city-badge"><span aria-hidden="true">🇬🇷</span>Dedeağaç</span>
+        <span class="city-badge"><span aria-hidden="true">🇭🇺</span>Budapeşte</span>
+      </div>
+      <p class="city-note" data-i18n="cityPackagesNote">ve Türkiye ile Avrupa'da yüzlerce şehirde 13.000+ sesli hikâye noktası — internetsiz indirme seçeneğiyle</p>
     </section>
 
     <section class="wrap section carplay-section" id="carplay" aria-labelledby="carplay-title">
@@ -416,8 +492,8 @@
       const translations = {
         tr: {
           pageTitle: "RoadCast | Yolun Hikâyesini ve Gündemi Dinle",
-          pageDescription: "RoadCast yol boyunca 13.000'den fazla noktayı sesli anlatır; Roadio ile kişisel günlük haber özetinizi dinleyin.",
-          navAria: "Ana menü", languageAria: "Dil seçimi", videoAria: "RoadCast uygulamasından gerçek kullanım videosu",
+          pageDescription: "İstanbul, Viyana, Paris, Roma ve daha yüzlerce şehirde 13.000+ noktanın tarihini konumunuza göre sesli dinleyin; Roadio ile günlük haber özetlerini eller serbest takip edin.",
+          navAria: "Ana menü", languageAria: "Dil seçimi", videoAria: "RoadCast uygulamasından gerçek kullanım videosu", cityBadgeAria: "Popüler şehir paketleri",
           progressAria: "Ses ilerlemesi", legalAria: "Yasal bağlantılar",
           navFeatures: "Özellikler", navCarplay: "CarPlay", navRoadio: "Roadio Haber", navHow: "Nasıl Çalışır?", navDownload: "İndir",
           heroBadge: "iOS & Apple CarPlay'de Yayında", heroTitle: "Yolun Hikâyesini ve <em>Gündemi Dinle.</em>",
@@ -430,6 +506,8 @@
           feature2Title: "Roadio – Günlük Haber Özetleri", feature2Desc: "Bilim, Spor, Sanat, Gündem ve tuttuğunuz takım arasından seçin; yolda kendi radyonuzu dinleyin.",
           feature3Title: "İnternetsiz Şehir Paketleri", feature3Desc: "Yurt dışına çıkmadan şehir paketlerini indirin; roaming ücreti ödemeden, çevrimdışı dinleyin.",
           feature4Title: "Kendi Dilinde AI Rehber", feature4Desc: "Dinlediğiniz yer veya rota hakkında yapay zekâ asistanına anında soru sorun.",
+          cityPackagesTitle: "Keşfedebileceğiniz Popüler Şehir Paketleri",
+          cityPackagesNote: "ve Türkiye ile Avrupa'da yüzlerce şehirde 13.000+ sesli hikâye noktası — internetsiz indirme seçeneğiyle",
           carplayEyebrow: "Gözünüz yolda, hikâyeler yanınızda", carplayTitle: "Apple CarPlay Desteği",
           carplayCopy: "Telefonunuza hiç dokunmadan, aracınızın ekranından tek dokunuşla yolculuğu başlatın. Yakındaki hikâyeleri ve Roadio haber özetlerini güvenli sürüş odağıyla dinleyin.",
           carplayVideoLabel: "ROADCAST · APPLE CARPLAY", carplayNote: "Tek dokunuşla yolculuğa başlayın",
@@ -443,8 +521,8 @@
         },
         en: {
           pageTitle: "RoadCast | Listen to Stories and News on the Road",
-          pageDescription: "RoadCast tells the stories of 13,000+ places along your route. Listen to personalized daily news with Roadio.",
-          navAria: "Main navigation", languageAria: "Language selector", videoAria: "Real-world video from the RoadCast app",
+          pageDescription: "Listen to the history of 13,000+ places across Istanbul, Vienna, Paris, Rome, and hundreds more cities; catch personalized daily news hands-free with Roadio.",
+          navAria: "Main navigation", languageAria: "Language selector", videoAria: "Real-world video from the RoadCast app", cityBadgeAria: "Popular city packs",
           progressAria: "Audio progress", legalAria: "Legal links",
           navFeatures: "Features", navCarplay: "CarPlay", navRoadio: "Roadio News", navHow: "How It Works", navDownload: "Download",
           heroBadge: "Live on iOS & Apple CarPlay", heroTitle: "Listen to the <em>Stories and News</em> Along the Way.",
@@ -457,6 +535,8 @@
           feature2Title: "Roadio – Daily News Briefings", feature2Desc: "Choose Science, Sports, Arts, current affairs, or your team and create your own radio for the road.",
           feature3Title: "Offline City Packs", feature3Desc: "Download city packs before traveling abroad and listen offline without roaming charges.",
           feature4Title: "AI Guide in Your Language", feature4Desc: "Ask the AI assistant questions about the place or route you're listening to.",
+          cityPackagesTitle: "Popular City Packs to Explore",
+          cityPackagesNote: "and 13,000+ audio story points across hundreds of cities in Türkiye and Europe — with an offline download option",
           carplayEyebrow: "Eyes on the road, stories by your side", carplayTitle: "Apple CarPlay Support",
           carplayCopy: "Start your journey with one tap on your car's display—without touching your phone. Listen to nearby stories and Roadio news briefings while keeping your focus on safe driving.",
           carplayVideoLabel: "ROADCAST · APPLE CARPLAY", carplayNote: "Start your journey with one tap",
